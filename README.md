@@ -1,61 +1,68 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0077B5&height=180§ion=header&text=5f32797a&fontSize=90&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0077B5&height=220&section=header&text=5f32797a&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Digital%20Dreamer&descSize=20&descAlignY=58&descAlign=50" />
 </div>
 
 <div align="center">
-  <p>
-    <b>Random Nomad Developer • Privacy Focused • Open Source Enthusiast</b>
-  </p>
-  <a href="https://discord.gg/pYEzHX3veh">
-    <img src="https://img.shields.io/discord/1325009466822889514?style=flat-square&logo=discord&logoColor=white&label=Discord&color=5865F2" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=0077B5&center=true&vCenter=true&width=500&lines=Random+Nomad+Developer;Privacy+Focused;Open+Source+Enthusiast" alt="Typing SVG" />
   </a>
 </div>
 
+<br/>
+
+### 🌌 Identity
+
+> *"Floating in the digital sea."*
+
+I navigate the web's infrastructure, building tools that empower user freedom and privacy. My work focuses on **reverse engineering**, **automation**, and creating seamless **user experiences** within the open-source ecosystem.
+
 ---
 
-### 🚀 About Me
+### 💠 Tech Arsenal
 
-Hi there, I'm 5f32797a 👋
-
-I'm a developer, privacy advocate, and open-source enthusiast with a passion for building useful tools and contributing to the community. My main interests lie in **Web Development** and the ever-evolving world of **AI/ML**. I'm always looking to learn new things and collaborate on exciting projects.
-
----
-
-### 💻 My Tech Stack
-<!-- ⚠️ IMPORTANT: Please customize this section with your skills! -->
-<p align="center">
+<div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,python,react,nodejs,docker,git,vscode" />
+    <img src="https://skillicons.dev/icons?i=react,ts,docker,python,vscode,linux,css,postgres,azure&theme=dark" />
   </a>
-</p>
-
----
-
-### 📊 My GitHub Stats
-
-<div align="center">
-  <!-- GitHub Stats Card -->
-  <img src="https://github-readme-stats.vercel.app/api?username=5f32797a&show_icons=true&theme=tokyonight&icon_color=0077B5&title_color=0077B5&text_color=c9d1d9" height="170" alt="GitHub Stats"/>
-  <!-- Top Languages Card -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=5f32797a&layout=compact&theme=tokyonight&title_color=0077B5&text_color=c9d1d9" height="170" alt="Most Used Languages"/>
 </div>
 
 ---
 
-### 🤝 Let's Connect & Support
+### 📊 Vital Statistics
 
-I love connecting with fellow developers and tech enthusiasts. You can find me on my Discord server, and if you find my work helpful, consider supporting me!
+<div align="center">
+  <table>
+    <tr>
+      <td>
+        <img src="https://github-readme-stats.vercel.app/api?username=5f32797a&show_icons=true&hide_border=true&bg_color=00000000&title_color=0077B5&text_color=99CCFF&icon_color=0077B5&ring_color=0077B5&hide=contribs" height="160" alt="stats"/>
+      </td>
+      <td>
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=5f32797a&layout=compact&hide_border=true&bg_color=00000000&title_color=0077B5&text_color=99CCFF" height="160" alt="langs"/>
+      </td>
+    </tr>
+  </table>
+  
+  <br/>
+  
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=5f32797a&hide_border=true&background=00000000&ring=0077B5&fire=0077B5&currStreakNum=99CCFF&sideNums=99CCFF&currStreakLabel=0077B5&sideLabels=0077B5&dates=99CCFF" alt="streak stats"/>
+</div>
+
+---
+
+### 🌐 Connect & Support
 
 <div align="center">
   <a href="https://discord.gg/pYEzHX3veh">
-    <img src="https://img.shields.io/badge/Join_My_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Server"/>
+    <img src="https://img.shields.io/badge/Discord-0077B5?style=for-the-badge&logo=discord&logoColor=white" height="40"/>
   </a>
-   
+  &nbsp;&nbsp;&nbsp;
   <a href="https://paypal.me/iwachr?country.x=JP&locale.x=en_US">
-    <img src="https://img.shields.io/badge/Support_with_PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="PayPal"/>
+    <img src="https://img.shields.io/badge/PayPal-004E7A?style=for-the-badge&logo=paypal&logoColor=white" height="40"/>
   </a>
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0077B5&height=120§ion=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0077B5&height=120&section=footer"/>
 </div>
