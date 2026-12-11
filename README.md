@@ -1,68 +1,43 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0077B5&height=220&section=header&text=5f32797a&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Digital%20Dreamer&descSize=20&descAlignY=58&descAlign=50" />
-</div>
+# 5f32797a
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=0077B5&center=true&vCenter=true&width=500&lines=Random+Nomad+Developer;Privacy+Focused;Open+Source+Enthusiast" alt="Typing SVG" />
-  </a>
-</div>
+I build open-source userscripts, reverse engineering and remediation scripts, adblock filters, and web tools.
 
-<br/>
+## Projects
 
-### 🌌 Identity
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [VimeoSPL](https://github.com/5f32797a/VimeoSPL) | Userscript that injects an HLS player and downloads separate video and audio streams on restricted Vimeo and Patreon embeds. | JavaScript |
+| [synaptics-trojan-remediation](https://github.com/5f32797a/synaptics-trojan-remediation) | Malware analysis, IoC documentation, and automated PowerShell cleanup for the `Synaptics.exe` backdoor and USB worm. | PowerShell |
+| [th-pirate-manga-adblock](https://github.com/5f32797a/th-pirate-manga-adblock) | Adblock filter list and userscript that removes gambling banners and overlays on Thai manga and streaming sites. | JavaScript |
+| [Pulsoid-to-VRChat-and-Discord](https://github.com/5f32797a/Pulsoid-to-VRChat-and-Discord) | Desktop tool that reads Bluetooth LE or Pulsoid heart rate data and sends it to VRChat OSC and Discord Rich Presence. | Python |
 
-> *"Floating in the digital sea."*
+## Stack
 
-I navigate the web's infrastructure, building tools that empower user freedom and privacy. My work focuses on **reverse engineering**, **automation**, and creating seamless **user experiences** within the open-source ecosystem.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,react,css,python,powershell,postgres,docker,linux,azure&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,react,css,python,powershell,postgres,docker,linux,azure&theme=light" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,css,python,powershell,postgres,docker,linux,azure&theme=dark" alt="JavaScript, TypeScript, React, CSS, Python, PowerShell, PostgreSQL, Docker, Linux, Azure" />
+</picture>
 
----
+## GitHub stats
 
-### 💠 Tech Arsenal
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=5f32797a&show_icons=true&hide=contribs&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=5f32797a&show_icons=true&hide=contribs&hide_border=false&border_color=d0d7de&bg_color=ffffff&title_color=0969da&text_color=1f2328&icon_color=0969da&ring_color=0969da" />
+    <img src="https://github-stats-extended.vercel.app/api?username=5f32797a&show_icons=true&hide=contribs&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&ring_color=58a6ff" height="165" alt="GitHub stats for 5f32797a" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=5f32797a&layout=compact&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=5f32797a&layout=compact&hide_border=false&border_color=d0d7de&bg_color=ffffff&title_color=0969da&text_color=1f2328" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=5f32797a&layout=compact&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="165" alt="Top languages for 5f32797a" />
+  </picture>
+</p>
 
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,ts,docker,python,vscode,linux,css,postgres,azure&theme=dark" />
-  </a>
-</div>
-
----
-
-### 📊 Vital Statistics
-
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=5f32797a&show_icons=true&hide_border=true&bg_color=00000000&title_color=0077B5&text_color=99CCFF&icon_color=0077B5&ring_color=0077B5&hide=contribs" height="160" alt="stats"/>
-      </td>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=5f32797a&layout=compact&hide_border=true&bg_color=00000000&title_color=0077B5&text_color=99CCFF" height="160" alt="langs"/>
-      </td>
-    </tr>
-  </table>
-  
-  <br/>
-  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=5f32797a&hide_border=true&background=00000000&ring=0077B5&fire=0077B5&currStreakNum=99CCFF&sideNums=99CCFF&currStreakLabel=0077B5&sideLabels=0077B5&dates=99CCFF" alt="streak stats"/>
-</div>
-
----
-
-### 🌐 Connect & Support
-
-<div align="center">
-  <a href="https://discord.gg/pYEzHX3veh">
-    <img src="https://img.shields.io/badge/Discord-0077B5?style=for-the-badge&logo=discord&logoColor=white" height="40"/>
-  </a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://paypal.me/iwachr?country.x=JP&locale.x=en_US">
-    <img src="https://img.shields.io/badge/PayPal-004E7A?style=for-the-badge&logo=paypal&logoColor=white" height="40"/>
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0077B5&height=120&section=footer"/>
-</div>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=5f32797a&hide_border=false&border=30363D&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=F0F6FC&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=5f32797a&hide_border=false&border=D0D7DE&background=FFFFFF&ring=0969DA&fire=0969DA&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=656D76&dates=656D76" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=5f32797a&hide_border=false&border=30363D&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=F0F6FC&sideNums=C9D1D9&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E" alt="Contribution streak for 5f32797a" />
+  </picture>
+</p>
